@@ -11,6 +11,8 @@
 
 [**Jogar agora**](https://sena295.github.io/ddos-defense/) · [Releases](https://github.com/Sena295/ddos-defense/releases) · [Reportar problema](https://github.com/Sena295/ddos-defense/issues)
 
+![Cidade Tech: mapa isométrico do jogo](docs/screenshot.png)
+
 </div>
 
 ---
